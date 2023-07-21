@@ -22,28 +22,17 @@ Le professeur peut ajouter ou supprimer un évènement ainsi que de consulter le
 ## **User stories:**
 
 ### Partie Elève: 
-|            | Scénario 1 |
-|------------|--|
-| Given      | Je suis connecté en tant qu'élève et je suis sur le tableau de bord |
-| When       | Je clique sur l'icône du calendrier  |
-| Then       | Je suis redirigé vers la page Calendrier |
 
-|            | Scénario 2 |
-|------------|--|
-| Given      | Je suis connecté en tant qu'élève |
-| When       | Je suis sur la page Calendrier  |
-| Then       | Le calendrier avec les évènements liée a l'élève sont affichés  |
+#### Je veux lire mes évènements du mois : 
+ Quand je suis sur la page Calendrier je veux pouvoir voir l'ensemble des événements
 
-### Partie Professeur: 
-|            | Scénario 1 |
-|------------|--|
-| Given      | Je suis connecté en tant qu'élève et je suis sur le tableau de bord |
-| When       | Je clique sur l'icône du calendrier  |
-| Then       | Je suis redirigé vers la page Calendrier |
+### Partie Professeur:
 
-|            | Scénario 2 |
-|------------|--|
-| Given      | Je suis connecté en tant qu'élève |
-| When       | Je suis sur la page Calendrier  |
-| Then       | Le calendrier avec les évènements liée a l'élève sont affichés  |
+#### Je veux lire mes évènements du mois: 
+ Quand je suis sur la page Calendrier je veux pouvoir voir l'ensemble des événements
 
+#### Je veux voir l'évènement:
+ Quand je clique sur un évènement, une modale s'ouvre avec des informations
+
+#### Je veux créer un événement : 
+ Quant je clique sur le bouton d'ajout, une modale s'ouvre avec un formulaire a remplir.
